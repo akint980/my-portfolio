@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/my-portfolio/static/css/main.7d4aebcb.css",
+    "main.js": "/my-portfolio/static/js/main.63dc7ade.js",
+    "static/media/weather.png": "/my-portfolio/static/media/weather.7532ace1e62236d059aa.png",
+    "static/media/sales.png": "/my-portfolio/static/media/sales.ec96e9fbd77df06d0d64.png",
+    "static/media/portfolio.png": "/my-portfolio/static/media/portfolio.f98d98d89065cb193b8c.png",
+    "static/media/segmentation.png": "/my-portfolio/static/media/segmentation.351131c5cedb0d327fad.png",
+    "index.html": "/my-portfolio/index.html",
+    "main.7d4aebcb.css.map": "/my-portfolio/static/css/main.7d4aebcb.css.map",
+    "main.63dc7ade.js.map": "/my-portfolio/static/js/main.63dc7ade.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d4aebcb.css",
+    "static/js/main.63dc7ade.js"
+  ]
+}
